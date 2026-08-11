@@ -1,0 +1,8 @@
+# Live credentials - never commit this. Copy config.sample.php to config.php
+# on the server and fill in real values there.
+config.php
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.log
